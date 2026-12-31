@@ -1,0 +1,1021 @@
+{
+  "source": "RallyeGo calendrier 2027",
+  "updated_at": "demo-dataset",
+  "events": [
+    {
+      "id": "ronde-jura",
+      "name": "Ronde du Jura",
+      "date": "15–16 janvier",
+      "month": "Janvier",
+      "championship": "Coupe de France des Rallyes",
+      "place": "Jura",
+      "country": "France",
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [],
+      "stages": []
+    },
+    {
+      "id": "monte-carlo",
+      "name": "Rallye Monte-Carlo",
+      "date": "20–24 janvier",
+      "month": "Janvier",
+      "championship": "WRC",
+      "place": "Monaco",
+      "country": "International",
+      "lat": 43.7384,
+      "lon": 7.4246,
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [
+        {
+          "driver": "Sébastien Ogier",
+          "codriver": "Vincent Landais",
+          "car": "Toyota GR Yaris Rally1",
+          "year": 2025
+        },
+        {
+          "driver": "Elfyn Evans",
+          "codriver": "Scott Martin",
+          "car": "Toyota GR Yaris Rally1",
+          "year": 2025
+        },
+        {
+          "driver": "Thierry Neuville",
+          "codriver": "Martijn Wydaeghe",
+          "car": "Hyundai i20 N Rally1",
+          "year": 2025
+        },
+        {
+          "driver": "Adrien Fourmaux",
+          "codriver": "Alexandre Coria",
+          "car": "Hyundai i20 N Rally1",
+          "year": 2025
+        }
+      ],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 12.4,
+          "status": "demo",
+          "points": [
+            [
+              43.7384,
+              7.4246,
+              180
+            ],
+            [
+              43.7504,
+              7.4426,
+              205
+            ],
+            [
+              43.7584,
+              7.4556,
+              248
+            ],
+            [
+              43.7664,
+              7.4696,
+              221
+            ],
+            [
+              43.779399999999995,
+              7.4765999999999995,
+              290
+            ],
+            [
+              43.7904,
+              7.4886,
+              315
+            ],
+            [
+              43.7994,
+              7.5026,
+              270
+            ],
+            [
+              43.8114,
+              7.5096,
+              335
+            ],
+            [
+              43.8194,
+              7.5236,
+              300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "porto-vecchio",
+      "name": "Rallye Porto-Vecchio – Sud Corse",
+      "date": "22–23 janvier",
+      "month": "Janvier",
+      "championship": "Coupe de France des Rallyes",
+      "place": "Porto-Vecchio",
+      "country": "France",
+      "lat": 41.5914,
+      "lon": 9.2795,
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 12.4,
+          "status": "demo",
+          "points": [
+            [
+              41.5914,
+              9.2795,
+              180
+            ],
+            [
+              41.6034,
+              9.297500000000001,
+              205
+            ],
+            [
+              41.6114,
+              9.310500000000001,
+              248
+            ],
+            [
+              41.6194,
+              9.3245,
+              221
+            ],
+            [
+              41.6324,
+              9.3315,
+              290
+            ],
+            [
+              41.6434,
+              9.3435,
+              315
+            ],
+            [
+              41.6524,
+              9.3575,
+              270
+            ],
+            [
+              41.6644,
+              9.364500000000001,
+              335
+            ],
+            [
+              41.6724,
+              9.3785,
+              300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suede",
+      "name": "Rallye de Suède",
+      "date": "18–21 février",
+      "month": "Février",
+      "championship": "WRC",
+      "place": "Suède",
+      "country": "International",
+      "lat": 63.8258,
+      "lon": 20.263,
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [
+        {
+          "driver": "Elfyn Evans",
+          "codriver": "Scott Martin",
+          "car": "Toyota GR Yaris Rally1",
+          "year": 2025
+        },
+        {
+          "driver": "Ott Tänak",
+          "codriver": "Martin Järveoja",
+          "car": "Hyundai i20 N Rally1",
+          "year": 2025
+        },
+        {
+          "driver": "Kalle Rovanperä",
+          "codriver": "Jonne Halttunen",
+          "car": "Toyota GR Yaris Rally1",
+          "year": 2025
+        }
+      ],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 12.4,
+          "status": "demo",
+          "points": [
+            [
+              63.8258,
+              20.263,
+              180
+            ],
+            [
+              63.8378,
+              20.281000000000002,
+              205
+            ],
+            [
+              63.845800000000004,
+              20.294,
+              248
+            ],
+            [
+              63.8538,
+              20.308000000000003,
+              221
+            ],
+            [
+              63.8668,
+              20.315,
+              290
+            ],
+            [
+              63.8778,
+              20.327,
+              315
+            ],
+            [
+              63.8868,
+              20.341,
+              270
+            ],
+            [
+              63.8988,
+              20.348000000000003,
+              335
+            ],
+            [
+              63.906800000000004,
+              20.362000000000002,
+              300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "castine",
+      "name": "Rallye Castine – Terre d’Occitanie",
+      "date": "5–7 mars",
+      "month": "Mars",
+      "championship": "Championnat de France des Rallyes Terre",
+      "place": "Lot",
+      "country": "France",
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [],
+      "stages": []
+    },
+    {
+      "id": "touquet",
+      "name": "Rallye du Touquet",
+      "date": "11–13 mars",
+      "month": "Mars",
+      "championship": "Championnat de France des Rallyes",
+      "place": "Le Touquet",
+      "country": "France",
+      "lat": 50.524,
+      "lon": 1.585,
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 12.4,
+          "status": "demo",
+          "points": [
+            [
+              50.524,
+              1.585,
+              180
+            ],
+            [
+              50.536,
+              1.603,
+              205
+            ],
+            [
+              50.544000000000004,
+              1.6159999999999999,
+              248
+            ],
+            [
+              50.552,
+              1.63,
+              221
+            ],
+            [
+              50.565,
+              1.637,
+              290
+            ],
+            [
+              50.576,
+              1.649,
+              315
+            ],
+            [
+              50.585,
+              1.663,
+              270
+            ],
+            [
+              50.597,
+              1.67,
+              335
+            ],
+            [
+              50.605000000000004,
+              1.684,
+              300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "croatie",
+      "name": "Rallye de Croatie",
+      "date": "8–11 avril",
+      "month": "Avril",
+      "championship": "WRC",
+      "place": "Croatie",
+      "country": "International",
+      "lat": 45.815,
+      "lon": 15.982,
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [
+        {
+          "driver": "Thierry Neuville",
+          "codriver": "Martijn Wydaeghe",
+          "car": "Hyundai i20 N Rally1",
+          "year": 2025
+        },
+        {
+          "driver": "Elfyn Evans",
+          "codriver": "Scott Martin",
+          "car": "Toyota GR Yaris Rally1",
+          "year": 2025
+        },
+        {
+          "driver": "Takamoto Katsuta",
+          "codriver": "Aaron Johnston",
+          "car": "Toyota GR Yaris Rally1",
+          "year": 2025
+        }
+      ],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 12.4,
+          "status": "demo",
+          "points": [
+            [
+              45.815,
+              15.982,
+              180
+            ],
+            [
+              45.827,
+              16.0,
+              205
+            ],
+            [
+              45.835,
+              16.012999999999998,
+              248
+            ],
+            [
+              45.842999999999996,
+              16.027,
+              221
+            ],
+            [
+              45.855999999999995,
+              16.034,
+              290
+            ],
+            [
+              45.867,
+              16.046,
+              315
+            ],
+            [
+              45.876,
+              16.06,
+              270
+            ],
+            [
+              45.888,
+              16.067,
+              335
+            ],
+            [
+              45.896,
+              16.081,
+              300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sierra-morena",
+      "name": "Rallye Sierra Morena",
+      "date": "23–25 avril",
+      "month": "Avril",
+      "championship": "ERC",
+      "place": "Cordoue, Espagne",
+      "country": "International",
+      "lat": 37.888,
+      "lon": -4.779,
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 12.4,
+          "status": "demo",
+          "points": [
+            [
+              37.888,
+              -4.779,
+              180
+            ],
+            [
+              37.9,
+              -4.761,
+              205
+            ],
+            [
+              37.908,
+              -4.748,
+              248
+            ],
+            [
+              37.916,
+              -4.734,
+              221
+            ],
+            [
+              37.928999999999995,
+              -4.727,
+              290
+            ],
+            [
+              37.94,
+              -4.715,
+              315
+            ],
+            [
+              37.949,
+              -4.701,
+              270
+            ],
+            [
+              37.961,
+              -4.694,
+              335
+            ],
+            [
+              37.969,
+              -4.68,
+              300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "japon",
+      "name": "Rallye du Japon",
+      "date": "3–6 juin",
+      "month": "Juin",
+      "championship": "WRC",
+      "place": "Japon",
+      "country": "International",
+      "lat": 35.181,
+      "lon": 136.906,
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [
+        {
+          "driver": "Thierry Neuville",
+          "codriver": "Martijn Wydaeghe",
+          "car": "Hyundai i20 N Rally1",
+          "year": 2025
+        },
+        {
+          "driver": "Elfyn Evans",
+          "codriver": "Scott Martin",
+          "car": "Toyota GR Yaris Rally1",
+          "year": 2025
+        },
+        {
+          "driver": "Sébastien Ogier",
+          "codriver": "Vincent Landais",
+          "car": "Toyota GR Yaris Rally1",
+          "year": 2025
+        }
+      ],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 12.4,
+          "status": "demo",
+          "points": [
+            [
+              35.181,
+              136.906,
+              180
+            ],
+            [
+              35.193,
+              136.924,
+              205
+            ],
+            [
+              35.201,
+              136.937,
+              248
+            ],
+            [
+              35.208999999999996,
+              136.951,
+              221
+            ],
+            [
+              35.221999999999994,
+              136.958,
+              290
+            ],
+            [
+              35.233,
+              136.97,
+              315
+            ],
+            [
+              35.242,
+              136.984,
+              270
+            ],
+            [
+              35.254,
+              136.991,
+              335
+            ],
+            [
+              35.262,
+              137.005,
+              300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rouergue",
+      "name": "Rallye du Rouergue",
+      "date": "1–3 juillet",
+      "month": "Juillet",
+      "championship": "Championnat de France des Rallyes",
+      "place": "Aveyron",
+      "country": "France",
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [],
+      "stages": []
+    },
+    {
+      "id": "finlande",
+      "name": "Rallye de Finlande",
+      "date": "29 juillet–1 août",
+      "month": "Juillet",
+      "championship": "WRC",
+      "place": "Jyväskylä, Finlande",
+      "country": "International",
+      "lat": 62.2426,
+      "lon": 25.7473,
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [
+        {
+          "driver": "Kalle Rovanperä",
+          "codriver": "Jonne Halttunen",
+          "car": "Toyota GR Yaris Rally1",
+          "year": 2025
+        },
+        {
+          "driver": "Ott Tänak",
+          "codriver": "Martin Järveoja",
+          "car": "Hyundai i20 N Rally1",
+          "year": 2025
+        },
+        {
+          "driver": "Thierry Neuville",
+          "codriver": "Martijn Wydaeghe",
+          "car": "Hyundai i20 N Rally1",
+          "year": 2025
+        }
+      ],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 12.4,
+          "status": "demo",
+          "points": [
+            [
+              62.2426,
+              25.7473,
+              180
+            ],
+            [
+              62.2546,
+              25.7653,
+              205
+            ],
+            [
+              62.262600000000006,
+              25.778299999999998,
+              248
+            ],
+            [
+              62.2706,
+              25.7923,
+              221
+            ],
+            [
+              62.2836,
+              25.7993,
+              290
+            ],
+            [
+              62.2946,
+              25.8113,
+              315
+            ],
+            [
+              62.3036,
+              25.8253,
+              270
+            ],
+            [
+              62.3156,
+              25.8323,
+              335
+            ],
+            [
+              62.323600000000006,
+              25.8463,
+              300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mont-blanc",
+      "name": "Rallye du Mont-Blanc",
+      "date": "9–11 septembre",
+      "month": "Septembre",
+      "championship": "Championnat de France des Rallyes",
+      "place": "Haute-Savoie",
+      "country": "France",
+      "kind": "Rallye",
+      "url": "https://www.rallyego.com/calendrier-2027/",
+      "past_entries": [],
+      "stages": []
+    },
+    {
+      "id": "safari-kenya",
+      "name": "Safari Rally Kenya",
+      "date": "18–21 mars",
+      "month": "Mars",
+      "championship": "WRC",
+      "place": "Naivasha, Kenya",
+      "country": "International",
+      "lat": -0.7167,
+      "lon": 36.431,
+      "kind": "Rallye",
+      "url": "https://www.wrc.com/",
+      "past_entries": [],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 10.0,
+          "status": "demo",
+          "points": [
+            [
+              -0.7167,
+              36.431,
+              100
+            ],
+            [
+              -0.7047,
+              36.446999999999996,
+              140
+            ],
+            [
+              -0.6917,
+              36.452999999999996,
+              180
+            ],
+            [
+              -0.6807,
+              36.471999999999994,
+              155
+            ],
+            [
+              -0.6647,
+              36.486,
+              220
+            ],
+            [
+              -0.6496999999999999,
+              36.498999999999995,
+              190
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rally-portugal",
+      "name": "Rally de Portugal",
+      "date": "6–9 mai",
+      "month": "Mai",
+      "championship": "WRC",
+      "place": "Matosinhos, Portugal",
+      "country": "International",
+      "lat": 41.182,
+      "lon": -8.689,
+      "kind": "Rallye",
+      "url": "https://www.wrc.com/",
+      "past_entries": [],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 10.0,
+          "status": "demo",
+          "points": [
+            [
+              41.182,
+              -8.689,
+              100
+            ],
+            [
+              41.194,
+              -8.673,
+              140
+            ],
+            [
+              41.207,
+              -8.667,
+              180
+            ],
+            [
+              41.218,
+              -8.648,
+              155
+            ],
+            [
+              41.234,
+              -8.634,
+              220
+            ],
+            [
+              41.249,
+              -8.621,
+              190
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acropolis",
+      "name": "Acropolis Rally",
+      "date": "25–28 juin",
+      "month": "Juin",
+      "championship": "WRC",
+      "place": "Lamia, Grèce",
+      "country": "International",
+      "lat": 38.9,
+      "lon": 22.433,
+      "kind": "Rallye",
+      "url": "https://www.wrc.com/",
+      "past_entries": [],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 10.0,
+          "status": "demo",
+          "points": [
+            [
+              38.9,
+              22.433,
+              100
+            ],
+            [
+              38.912,
+              22.448999999999998,
+              140
+            ],
+            [
+              38.925,
+              22.455,
+              180
+            ],
+            [
+              38.936,
+              22.474,
+              155
+            ],
+            [
+              38.952,
+              22.488,
+              220
+            ],
+            [
+              38.967,
+              22.501,
+              190
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rally-chile",
+      "name": "Rally Chile Bio Bío",
+      "date": "10–13 septembre",
+      "month": "Septembre",
+      "championship": "WRC",
+      "place": "Concepción, Chili",
+      "country": "International",
+      "lat": -36.827,
+      "lon": -73.05,
+      "kind": "Rallye",
+      "url": "https://www.wrc.com/",
+      "past_entries": [],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 10.0,
+          "status": "demo",
+          "points": [
+            [
+              -36.827,
+              -73.05,
+              100
+            ],
+            [
+              -36.815,
+              -73.03399999999999,
+              140
+            ],
+            [
+              -36.802,
+              -73.02799999999999,
+              180
+            ],
+            [
+              -36.791,
+              -73.009,
+              155
+            ],
+            [
+              -36.775,
+              -72.99499999999999,
+              220
+            ],
+            [
+              -36.76,
+              -72.982,
+              190
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rally-saudi",
+      "name": "Rally Saudi Arabia",
+      "date": "Novembre",
+      "month": "Novembre",
+      "championship": "WRC",
+      "place": "Jeddah, Arabie saoudite",
+      "country": "International",
+      "lat": 21.4858,
+      "lon": 39.1925,
+      "kind": "Rallye",
+      "url": "https://www.wrc.com/",
+      "past_entries": [],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 10.0,
+          "status": "demo",
+          "points": [
+            [
+              21.4858,
+              39.1925,
+              100
+            ],
+            [
+              21.4978,
+              39.2085,
+              140
+            ],
+            [
+              21.5108,
+              39.2145,
+              180
+            ],
+            [
+              21.521800000000002,
+              39.2335,
+              155
+            ],
+            [
+              21.5378,
+              39.2475,
+              220
+            ],
+            [
+              21.5528,
+              39.2605,
+              190
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rally-estonia",
+      "name": "Rally Estonia",
+      "date": "Juillet",
+      "month": "Juillet",
+      "championship": "ERC / International",
+      "place": "Tartu, Estonie",
+      "country": "International",
+      "lat": 58.378,
+      "lon": 26.729,
+      "kind": "Rallye",
+      "url": "https://www.rallyestonia.com/",
+      "past_entries": [],
+      "stages": [
+        {
+          "name": "Spéciale de démonstration · tracé indicatif",
+          "length_km": 10.0,
+          "status": "demo",
+          "points": [
+            [
+              58.378,
+              26.729,
+              100
+            ],
+            [
+              58.39,
+              26.744999999999997,
+              140
+            ],
+            [
+              58.403,
+              26.750999999999998,
+              180
+            ],
+            [
+              58.414,
+              26.77,
+              155
+            ],
+            [
+              58.43,
+              26.784,
+              220
+            ],
+            [
+              58.445,
+              26.797,
+              190
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
