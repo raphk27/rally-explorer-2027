@@ -1,0 +1,12 @@
+{
+  "name": "Rally Explorer 2027",
+  "short_name": "Rally Explorer",
+  "description": "Calendrier mondial des rallyes, carte et fiches d'épreuves.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0f12",
+  "theme_color": "#111318",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
